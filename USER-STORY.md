@@ -50,6 +50,9 @@
     * I am redirected to my artist profile page with my info and a "add art" button
     * Pressing "add art" takes me to a new page when I am able to upload at least one and up to 5 pictures of my art piece along with a name, description and price.
     * Hitting submit on the art piece will redirect me to the new art piece details page.
+  * When I already have a artists profile created:
+    * When I click he "add my art" in the navigation I am redirected to a new page when I am able to upload at least one and up to 5 pictures of my art piece along with a name, description and price.
+    * Hitting submit on the art piece will redirect me to the new art piece details page.
 
 ### Update/Delete Art Piece
  * As a logged in user who is a designated artist with art submitted under the profile button there will be a link to "manage my art"
