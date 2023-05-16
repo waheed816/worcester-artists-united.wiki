@@ -48,10 +48,10 @@
   * When I first attempt to add my art work:
     * I am redirected to a page where I am required to fill out my artist profile with required: name, inspirational quote, location, about me small bio and click submit
     * I am redirected to my artist profile page with my info and a "add art" button
-    * Pressing "add art" takes me to a new page when I am able to upload at least one and up to 5 pictures of my art piece along with a name, description and price.
+    * Pressing "add art" takes me to a new page where I am able to upload at least one and up to 5 pictures of my art piece along with a name, description and price.
     * Hitting submit on the art piece will redirect me to the new art piece details page.
   * When I already have a artists profile created:
-    * When I click he "add my art" in the navigation I am redirected to a new page when I am able to upload at least one and up to 5 pictures of my art piece along with a name, description and price.
+    * When I click the "add my art" in the navigation I am redirected to a new page where I am able to upload at least one and up to 5 pictures of my art piece along with a name, description and price.
     * Hitting submit on the art piece will redirect me to the new art piece details page.
 
 ### Update/Delete Art Piece
