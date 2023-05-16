@@ -1,5 +1,3 @@
-# MVP FEATURE LIST
-
 ## Users
 
 ### Sign Up
