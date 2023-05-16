@@ -59,10 +59,15 @@
 
 ## Wish List
 
+### Read wishlist
+
+* There will be a link in the navigation to a user's wishlist.
+    * Clicking this button will redirect user to their wishlist which displays all current art pieces they've added to their wishlist.
+
 ### Add to/ delete from wishlist
 
 * There will be a button in the art details page labeled "add to wishlist" for all users except for the artist who posted the piece of art.
-    * Clicking this button will add the piece of art to the user's wish list and change the button to "remove from wishlist" and redirect user to their wishlist
+    * Clicking this button will add the piece of art to the user's wish list and change the button to "remove from wishlist" and redirect user to their wishlist where they can view their wish list.
     * The "remove from wishlist" button on the art details page will remove the piece from the user's wishlist after a modals asks them to confirm
     * Their will also be a "remove from wishlist" button under every piece of art in the user's wishlist which upon pressing will delete the art piece from the user's wishlist after a modal confirmation and render the wishlist page wit the art piece they just deleted
 
