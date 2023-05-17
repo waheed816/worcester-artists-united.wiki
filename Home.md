@@ -1,1 +1,1 @@
-Welcome to the Independent-Artists-Collective wiki!
+Welcome to the worcester-artists-united wiki!
